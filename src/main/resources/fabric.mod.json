@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "xptext",
+  "version": "1.0.0",
+  "name": "XP Text Customizer",
+  "description": "Replaces the HUD experience level text with custom text and can draw a customizable player head (from a Minecraft username or a skin website URL) between the hearts and the hunger bar.",
+  "authors": [
+    {
+      "name": "zombozo1980"
+    }
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "zombozo.xptext.XpTextMod"
+    ]
+  },
+  "mixins": [
+    "xptext.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "mixinextras": ">=0.4.1"
+  }
+}
